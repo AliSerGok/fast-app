@@ -1,0 +1,65 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next.js build output
+.next/
+out/
+
+# production
+build/
+dist/
+
+# misc
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# vercel / netlify
+.vercel/
+.netlify/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# system files
+Desktop.ini
+*.log
+
+# coverage & testing
+coverage/
+*.lcov
+jest-cache/
+jest-tmp/
+.tmp/
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# local data
+*.sqlite
+*.db
+*.db3
+*.sqlite3
+
+# OS or tooling specific
+*.pid
+*.seed
+*.pid.lock
